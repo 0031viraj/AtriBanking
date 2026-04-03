@@ -1,0 +1,227 @@
+/* --- Abstracted Bank Logo Styles --- */
+.bank-logo-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.bank-logo-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    background: linear-gradient(135deg, #2768F5, #00e5ff); /* default gradient */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bank-logo-icon i {
+    color: #ffffff;
+    font-size: 22px;
+}
+
+.bank-logo-text h2 {
+    margin: 0;
+    font-size: 20px;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+.bank-status {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    color: #8aa4ff;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.bank-status span {
+    width: 8px;
+    height: 8px;
+    background: #00ff88;
+    border-radius: 50%;
+    box-shadow: 0 0 8px #00ff88;
+}
+
+/* Optional Hover Effect for Bank Logos */
+.bank-logo-icon:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 6px 20px rgba(39, 104, 245, 0.6);
+}   ADD THIS LOGOM INTO body {
+    margin: 0;
+    font-family: 'Inter', system-ui, sans-serif;
+    background: #f8fafc;
+}
+
+.loan-navbar {
+    background: #0f172a;
+    color: white;
+    padding: 16px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.atri-bank-logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.atri-logo-icon {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, #2768F5, #00e5ff);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(39, 104, 245, 0.4);
+}
+
+.atri-logo-icon i {
+    color: #ffffff;
+    font-size: 22px;
+}
+
+.atri-logo-text h2 {
+    margin: 0;
+    font-size: 20px;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+.atri-status {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    color: #8aa4ff;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.atri-status span {
+    width: 8px;
+    height: 8px;
+    background: #00ff88;
+    border-radius: 50%;
+    box-shadow: 0 0 8px #00ff88;
+}
+
+.back-btn {
+    background: transparent;
+    border: 1px solid #38bdf8;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #38bdf8;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+    background: #38bdf8;
+    color: #0f172a;
+    transform: translateY(-2px);
+}
+.loan-wrapper {
+    max-width: 1000px;
+    margin: 40px auto 60px;
+    padding: 0 20px;
+}
+
+.loan-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.loan-table th {
+    background: #0f172a;
+    color: white;
+    padding: 12px;
+    font-weight: 600;
+    font-size: 13px;
+    text-align: center;
+}
+
+.loan-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: center;
+    font-size: 14px;
+    color: #334155;
+}
+
+.loan-table tr:hover {
+    background: #f1f5f9;
+    transition: 0.2s;
+}
+
+.status-pending {
+    color: #d97706;
+    font-weight: bold;
+}
+
+.status-approved {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.status-rejected {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+
+.approve-btn, .reject-btn {
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.approve-btn {
+    background: #16a34a;
+    color: white;
+}
+
+.approve-btn:hover {
+    background: #138a36;
+}
+
+.reject-btn {
+    background: #dc2626;
+    color: white;
+}
+
+.reject-btn:hover {
+    background: #b91c1c;
+}
+.atri-footer {
+    background: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 30px;
+    font-size: 11px;
+}
+@media (max-width: 768px) {
+    .loan-wrapper {
+        padding: 0 10px;
+    }
+
+    .loan-table th, .loan-table td {
+        padding: 10px;
+        font-size: 12px;
+    }
+}    

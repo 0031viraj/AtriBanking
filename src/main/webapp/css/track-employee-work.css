@@ -1,0 +1,199 @@
+body {
+    margin: 0;
+    font-family: 'Inter', system-ui, sans-serif;
+    background: #f8fafc;
+}
+
+.atri-navbar {
+    background: #0f172a;
+    color: white;
+    padding: 16px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.logo-box {
+    background: #2563eb;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+
+
+.back-btn {
+    background: transparent;
+    border: 1px solid #38bdf8;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #38bdf8;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+    background: #38bdf8;
+    color: #0f172a;
+    transform: translateY(-2px);
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero-badge {
+    background: rgba(56,189,248,0.2);
+    border: 1px solid rgba(56,189,248,0.4);
+    padding: 6px 12px;
+    font-size: 11px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.form-wrapper {
+    max-width: 900px;
+    margin: -40px auto 60px;
+    padding: 0 20px;
+}
+
+.form-card {
+    background: white;
+    border-radius: 14px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.form-grid {
+    display: grid;
+    gap: 20px;
+}
+
+.name-grid {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #334155;
+}
+
+.form-group input,
+.form-group select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.submit-btn {
+    width: 100%;
+    background: #0f172a;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: black;
+}
+
+.encryption-text {
+    text-align: center;
+    font-size: 10px;
+    color: green;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.atri-footer {
+    background: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 30px;
+    font-size: 11px;
+}
+
+@media (max-width: 768px) {
+    .name-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.atri-bank-logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.atri-logo-icon {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, #2768F5, #00e5ff);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(39, 104, 245, 0.4);
+}
+
+.atri-logo-icon i {
+    color: #ffffff;
+    font-size: 22px;
+}
+
+.atri-logo-text h2 {
+    margin: 0;
+    font-size: 20px;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+.atri-status {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    color: #8aa4ff;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.atri-status span {
+    width: 8px;
+    height: 8px;
+    background: #00ff88;
+    border-radius: 50%;
+    box-shadow: 0 0 8px #00ff88;
+}
